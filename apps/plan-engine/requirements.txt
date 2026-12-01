@@ -1,9 +1,9 @@
-fastapi==0.156.4
+fastapi==0.165.0
 uvicorn==0.54.0
-python-multipart==0.0.32
+python-multipart==0.0.34
 ezdxf==1.4.5
-pdfplumber==0.11.10
-pypdfium2==5.14.0
-numpy==2.5.4
-opencv-python-headless==5.0.0.93
+pdfplumber==0.11.11
+pypdfium2==5.15.2
+numpy==2.5.5
+opencv-python-headless==5.1.0.95
 pillow==13.0.0
